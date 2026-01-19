@@ -1,0 +1,327 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #5f6f52;
+  color: #000;
+}
+
+div {
+  background-color: #eae4d5;
+  width: 1120px;
+  place-self: center;
+  justify-items: center;
+}
+
+header {
+  padding-top: 80px;
+  place-items: center;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:visited {
+  color: #000;
+}
+
+header ul a:hover {
+  color: #5f6f52;
+  font-weight: 500;
+}
+
+.language-toggle {
+  display: flex;
+  gap: 5px;
+}
+
+.language-toggle img {
+  width: 20px;
+}
+
+h1 {
+  font-family: "Megrim", system-ui;
+  font-size: 96px;
+  font-weight: 400;
+}
+
+nav {
+  background-color: #fff;
+  width: 1120px;
+  font-family: "Macondo", cursive;
+  font-size: 18px;
+}
+
+nav a {
+  color: #000;
+}
+
+header ul {
+  display: flex;
+  gap: 20px;
+  place-self: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+header li {
+  list-style-type: none;
+  padding: 10px;
+}
+
+header li:hover {
+  cursor: pointer;
+  scale: calc(1.15);
+}
+
+header li:active {
+  font-weight: 600;
+}
+
+main {
+  display: flex;
+  gap: 16px;
+}
+
+main img {
+  width: 586px;
+}
+
+main p {
+  font-family: "Roboto", sans-serif;
+}
+
+article span,
+h2,
+h3 {
+  font-family: "Libre Bodoni", serif;
+}
+
+article p,
+aside ul {
+  font-size: 14px;
+  line-height: 18px;
+}
+
+article {
+  background-color: #fff;
+  width: 646px;
+  height: 2032px;
+  align-items: center;
+  padding-top: 35px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+article img {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+aside {
+  background-color: #fff;
+  width: 284px;
+  height: 736px;
+  padding-top: 34px;
+  display: flex;
+  flex-direction: column;
+  padding-left: 40px;
+  gap: 30px;
+}
+
+aside ul {
+  list-style-type: none;
+  padding-top: 15px;
+}
+
+aside ul li {
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  line-height: 32px;
+}
+
+aside ul li:hover {
+  cursor: pointer;
+}
+
+.redes-sociais ul {
+  display: flex;
+  flex-direction: row;
+  padding-top: 10px;
+}
+
+.redes-sociais img {
+  width: 40px;
+}
+
+h3 {
+  font-size: 16px;
+}
+
+.pesquisa-por-genero ul {
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  background-color: #fff;
+  width: 946px;
+  height: 70px;
+  margin-top: 15px;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+}
+
+footer span {
+  padding-top: 17px;
+  cursor: pointer;
+}
+
+.contato {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 946px;
+  height: 626px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  padding-top: 25px;
+  gap: 10px;
+}
+
+.nome,
+.email,
+.assunto {
+  width: 400px;
+  height: 30px;
+  background-color: #f2f2f2;
+  background-position: 15px center;
+  background-repeat: no-repeat;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+}
+
+.nome,
+.email,
+.assunto {
+  padding-left: 47px;
+}
+
+.nome,
+.email,
+.assunto,
+.mensagem {
+  border: none;
+}
+
+.nome {
+  background-image: url(/imgs/icon-nome.svg);
+}
+
+.email {
+  background-image: url(/imgs/icon-email.svg);
+}
+
+.assunto {
+  background-image: url(/imgs/icon-assunto.svg);
+}
+
+.mensagem {
+  background-image: url(/imgs/icon-mensagem.svg);
+  background-repeat: no-repeat;
+  width: 400px;
+  height: 300px;
+  background-color: #f2f2f2;
+  background-position-x: 15px;
+  background-position-y: 15px;
+  padding-left: 47px;
+  padding-top: 15px;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+}
+
+.enviar {
+  border: none;
+  height: 30px;
+  color: white;
+  background-color: #5f6f52;
+}
+
+.enviar:hover {
+  filter: contrast(1.5);
+  cursor: pointer;
+}
+
+input:focus,
+textarea:focus {
+  outline: 1px solid #b99470;
+}
+
+#quem-escreve {
+  width: 946px;
+  display: flex;
+  flex-direction: column;
+  height: 700px;
+}
+
+#quem-escreve section {
+  display: flex;
+  flex-direction: column;
+}
+
+#quem-escreve section img {
+  margin: 0 auto;
+}
+
+#quem-escreve section p {
+  width: 42rem;
+  line-height: 18px;
+}
+
+#videos-parceiros {
+  width: 946px;
+  height: 700px;
+}
+
+#videos-parceiros section {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+#videos-parceiros iframe {
+  flex-basis: 40%;
+}
+
+#estante {
+  width: 946px;
+  height: 330px;
+}
+
+#estante section {
+  display: flex;
+  justify-content: center;
+}
+
+#estante div {
+  background-color: white;
+  align-self: flex-start;
+  width: 800px;
+  display: flex;
+  flex-direction: column;
+  width: 360px;
+  gap: 1rem;
+}
